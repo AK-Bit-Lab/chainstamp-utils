@@ -1,0 +1,26 @@
+{
+  "name": "chainstamp-utils",
+  "version": "0.1.1",
+  "description": "Utility helpers for the ChainStamp ecosystem.",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "keywords": [
+    "chainstamp",
+    "stacks",
+    "utils",
+    "hashing"
+  ],
+  "author": "AdekunleBamz",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AK-Bit-Lab/chainstamp-utils.git"
+  },
+  "bugs": {
+    "url": "https://github.com/AK-Bit-Lab/chainstamp-utils/issues"
+  },
+  "homepage": "https://github.com/AK-Bit-Lab/chainstamp-utils#readme",
+  "publishConfig": {
+    "access": "public"
+  }
+}
